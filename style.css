@@ -1,4 +1,16 @@
 div{
     margin: auto;
+    border: 1px solid grey;
+    text-align: center;
+    margin: 10px 550px;
+}
 
+form{
+    line-height: 2;
+}
+
+button{
+    border: none;
+    padding: 5px;
+    background-color: lightgreen;
 }

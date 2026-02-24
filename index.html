@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tip Calculator</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
     <div>
@@ -12,12 +13,12 @@
         <p>Enter the bill amount and tip precentage</p>
         <form>
             <label>Bill amount: </label><br>
-            <input type="number"/><br>
+            <input id="amount" type="number" min="0"/><br>
             <label>Tip percentage: </label><br>
-            <input type="number"/><br>
-            <button type="submit" onclick="calc()">Calculate</button>
+            <input id="tip" type="number" min="0"/><br>
+            <button type="button" onclick="calc()">Calculate</button>
         </form>
-        <p>Total: $</p><p id="ans"></p>
+        <p>Total: $<span id="ans"></span></p>
     </div> 
 </body>
 </html>
